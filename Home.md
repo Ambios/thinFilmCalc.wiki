@@ -1,0 +1,2 @@
+# Thin Film Calculator
+### This little program takes input from the user about the spectral range over which the spectra is acquired, the real part of the refractive index of the thin film being measured, and the number of maxima in the spectrum. From this the thin film thickness is calculated. The Data.txt file is the repository for historic measurements, while the films.txt file is a library file of thin films that have been used for previous measurements.
